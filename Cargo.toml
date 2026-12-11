@@ -81,14 +81,14 @@ zip = { version = "9.5", default-features = false, features = ["deflate-flate2"]
 
 # Test support module (`dove::testing`), enabled for this crate's own tests via the self dev-dependency below.
 tempfile = { version = "3", optional = true }
-lopdf = { version = "0.47", default-features = false }
+lopdf = { version = "0.48", default-features = false }
 
 # Unix: rlimits, uids, O_NOFOLLOW. Windows: ACLs, DPAPI and the admin pipe's peer identity (PLAN A58).
 [target.'cfg(unix)'.dependencies]
 nix = { version = "0.32", features = ["user", "resource", "fs", "process"] }
 
 [target.'cfg(windows)'.dependencies]
-windows-sys = { version = "0.61", features = [
+windows-sys = { version = "0.101", features = [
     "Win32_Foundation",
     "Win32_NetworkManagement_IpHelper",
     "Win32_Security",
